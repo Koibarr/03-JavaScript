@@ -190,7 +190,7 @@ convertButton.addEventListener('click', () => {
     // Use fromCurrency and toCurrency variables to represent the user-selected currencies in the API request.
     const fromCurrencyCode = fromCurrency.value;
     const toCurrencyCode = toCurrency.value;
-    var exchangeAPI = `https://v6.exchangerate-api.com/v6/539d0eb20dd0b83f179814d6/latest/${fromCurrencyCode}`;
+    var exchangeAPI = `https://v6.exchangerate-api.com/v6/${API-CODE}/latest/${fromCurrencyCode}`;
 
     fetch(exchangeAPI)
     .then(response => {
